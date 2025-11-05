@@ -1,0 +1,33 @@
+.hero-section {
+    padding: 4rem 2rem;
+    margin: 2rem 0;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.hero-section h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #2E2E38; /* Ваш фирменный темный цвет */
+}
+
+.hero-section .lead {
+    color: #4a5568;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1.5rem;
+}
+
+.hero-section hr {
+    max-width: 100px;
+    margin: 2rem auto;
+}
+
+/* Сделаем кнопку "Перейти к счетам" более заметной */
+.hero-section .btn-secondary {
+    font-weight: 700;
+    padding: 0.75rem 2rem;
+}

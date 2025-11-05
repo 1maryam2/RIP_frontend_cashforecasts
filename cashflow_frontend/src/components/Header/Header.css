@@ -1,0 +1,8 @@
+/* src/components/Header/Header.css */
+.logo-cash {
+    color: #FFE600; /* Используем ваш желтый, но можно и $primary, если настроить экспорт */
+}
+
+.logo-flow {
+    color: #FFFFFF;
+}

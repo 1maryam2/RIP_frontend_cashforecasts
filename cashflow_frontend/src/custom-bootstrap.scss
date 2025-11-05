@@ -1,0 +1,69 @@
+/* 1. НАШИ КАСТОМНЫЕ ПЕРЕМЕННЫЕ BOOTSTRAP */
+
+// == Основные цвета ==
+$dark: #2E2E38; // Ваш фирменный темный
+$primary: #FFE600; // Ваш фирменный желтый
+$light: #eef2f7; // Ваш светлый фон
+$white: #ffffff;
+$secondary: #6c757d; // Цвет для кнопок "Добавлено"
+
+// == Настройка всего body ==
+$body-bg: $light;
+$body-color: #2d3748;
+$font-family-sans-serif: 'Montserrat', sans-serif;
+
+// == Стили для Navbar (Header) ==
+$navbar-padding-y: 1rem;
+$navbar-padding-x: 0; // Отступы будет контролировать Container
+$navbar-dark-color: rgba($white, 0.7);
+$navbar-dark-hover-color: $white;
+$navbar-brand-font-size: 1.75rem;
+$navbar-brand-font-weight: 700;
+$navbar-brand-padding-y: 0;
+
+// == Стили для Карточек ==
+$card-bg: $dark; // <<< КАРТОЧКИ СТАНУТ ТЕМНЫМИ
+$card-border-width: 0;
+$card-border-radius: 12px;
+$card-color: $white;
+$card-spacer-y: 1.75rem;
+$card-spacer-x: 1.75rem;
+$card-title-color: #d1d5db;
+
+// == Стили для Кнопок ==
+$btn-border-radius: 20px;
+$btn-padding-y: 0.5rem;
+$btn-padding-x: 1rem;
+$btn-font-weight: 500;
+$btn-font-size: 0.9rem;
+
+// Кнопка "Добавить" (используем variant="secondary")
+$btn-secondary-bg: transparent;
+$btn-secondary-color: $primary;
+$btn-secondary-border-color: $primary;
+$btn-secondary-hover-bg: $primary;
+$btn-secondary-hover-color: $dark;
+$btn-secondary-hover-border-color: $primary;
+
+// Кнопка "Подробнее" (используем variant="outline-light")
+$btn-outline-light-color: #d1d5db;
+$btn-outline-light-border-color: #d1d5db;
+$btn-outline-light-hover-color: $dark;
+$btn-outline-light-hover-bg: #d1d5db;
+$btn-outline-light-hover-border-color: #d1d5db;
+
+// Кнопка "Найти" (используем variant="dark")
+$btn-dark-color: $dark;
+$btn-dark-bg: $white;
+$btn-dark-border-color: $dark;
+$btn-dark-hover-color: $white;
+$btn-dark-hover-bg: $dark;
+$btn-dark-hover-border-color: $dark;
+
+
+/* 2. ОБЯЗАТЕЛЬНО! Импортируем "мозги" Bootstrap */
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+
+/* 3. Импортируем всю библиотеку Bootstrap */
+@import "bootstrap/scss/bootstrap";
